@@ -7,3 +7,8 @@ Ein Multi-Language-Projekt von **FreeCoder-DE**, das die wichtigsten Programmier
 * **CUDA C++ (`kernel.cu`):** Direkte GPU-Programmierung auf tausenden CUDA-Kernen
 * **Linux Bash (`server.sh`):** Steuerung von KI-Rechenzentren & Supercomputern
 * **Rust (`driver.rs`):** Moderne, speichersichere Hardware- & Treiber-Entwicklung
+
+
+
+
+
