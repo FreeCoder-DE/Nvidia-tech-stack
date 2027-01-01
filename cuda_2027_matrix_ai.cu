@@ -51,3 +51,8 @@ int main() {
     cudaFree(d_out);
     return 0;
 }
+
+
+%%bash
+nvcc -O3 -arch=sm_75 cuda_2027_matrix_ai.cu -o cuda_2027
+./cuda_2027
